@@ -10,6 +10,10 @@
 ## 1.[프로젝트 생성](https://mynameiskgw.tistory.com/28)
 ## 2.[로그인 API](https://mynameiskgw.tistory.com/24)
 
+---
+
+
+## Commit 규칙
 타입 이름 | 내용
 -- | --
 feat | 새로운 기능에 대한 커밋
