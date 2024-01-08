@@ -1,4 +1,3 @@
-커밋 규칙:
 <html>
 <body>
 <!--StartFragment-->
