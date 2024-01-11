@@ -27,6 +27,19 @@ refactor | 코드 리팩토링에 대한 커밋
 test | 테스트 코드 수정에 대한 커밋
 perf | 성능 개선에 대한 커밋
 
+## Code Convention
+ID | 규칙
+-- | --
+클래스 | PascalCase
+인터페이스 | PascalCase
+패키지 명 | LowerCase
+열거형 | PascalCase
+메서드 | PascalCase
+프로퍼티 | LowerCase
+전역변수 | CamelCase
+지역변수 | CamelCase
+상수 | UpperCase
+
 <br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
